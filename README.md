@@ -100,7 +100,8 @@ This project demonstrates how student feedback data can be transformed into valu
 
 ## 📸 Sample Output
 
-<img width="1250" height="701" alt="image" src="[https://github.com/user-attachments/assets/ab11780d-d65c-4169-af42-359d9c660e9a](https://kommodo.ai/i/jRkFs0x8vYPghBcyy2YT)" />
+<img width="1222" height="682" alt="Screenshot 2026-04-29 234603" src="https://github.com/user-attachments/assets/af50ed87-6b4c-4b01-8015-73ef60b7325d" />
+
 
 ---
 
