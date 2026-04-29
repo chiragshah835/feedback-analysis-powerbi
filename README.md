@@ -100,7 +100,7 @@ This project demonstrates how student feedback data can be transformed into valu
 
 ## 📸 Sample Output
 
-*Add your Power BI dashboard screenshot here*
+<img width="1250" height="701" alt="image" src="[https://github.com/user-attachments/assets/ab11780d-d65c-4169-af42-359d9c660e9a](https://kommodo.ai/i/jRkFs0x8vYPghBcyy2YT)" />
 
 ---
 
